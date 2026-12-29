@@ -20,6 +20,14 @@ The PNGs are reconstructed images, not an encoded DCT bitstream. Their sizes are
 
 Presented by Cem Akkaya. EE451 Project.
 
+## Example results
+
+| Quality 90 | Quality 1 |
+| --- | --- |
+| ![Reconstruction at quality 90](compressed_RGB_Q90.png) | ![Reconstruction at quality 1](compressed_RGB_Q1.png) |
+
+The repository also includes outputs at quality 50, 20 and 10, and a [report excerpt](report-excerpt.pdf).
+
 ## Documentation
 
 [Report excerpt](report-excerpt.pdf): pages 2–18 of the course report; the cover is omitted.
